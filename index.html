@@ -20,7 +20,7 @@
         </header>
 
         <h4> Authors </h4>
-        <div style="font-size: medium;">Kaiying Wu, Wenbin Jiang, Wen Zhang,Yang Zhang,Fei Wen</div>
+        <div style="font-size: medium;">Kaiying Wu, Wenbin Jiang, Wen Zhang, Yang Zhang, Fei Wen</div>
         <h4> Abstract </h4>
         <div style="font-size: medium;"> 
             Recent flow-based generative speech enhancement models learn the distributional mapping from noisy to clean speech but typically require a large number of function evaluations, often five or more, to produce a clean waveform. In this work, we take a different approach: rather than learning the time-dependent diffeomorphic map from noisy speech to clean speech, we learn the map from Gaussian noise to real noise. This formulation enables the network to directly estimate and subtract the true noise component. Building on Rectified Flow (ReFlow), we further correct estimation bias, enabling one-step ordinary differential equation (ODE) inference without sacrificing denoising quality. Experiments on the popular VoiceBank+DEMAND dataset demonstrate the efficiency of the proposed method, reducing inference to a single ODE step and achieving an SI-SDR of 19.86 dB, thereby surpassing existing flow-based models.
@@ -31,7 +31,6 @@
             <li>The <a href="https://datashare.ed.ac.uk/handle/10283/2791"> VoiceBank+DEMAND </a> dataset is used for demo. </li>
             <li> Audio samples of the test set we processed are available at the repository (<a href="https://github.com/wky713/Reflow_audio/tree/4598202f0eaf5d1d163b1a426b6207cafa49857c/audios">voicebank</a>).</li>
         
-#删除setups compared method 
     </br>
         <h4> Audio Samples </h4>
         <!-- <hr class="hr_line"> -->
